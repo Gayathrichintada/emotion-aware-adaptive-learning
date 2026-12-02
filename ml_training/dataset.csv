@@ -1,0 +1,231 @@
+text,emotion
+I don't understand how primary keys work.,Confused
+I'm confused about the difference between a class and an object.,Confused
+The steps in this algorithm are unclear to me.,Confused
+I cannot figure out why this SQL query returns no rows.,Confused
+What does normalization mean in DBMS?,Confused
+I keep mixing up a stack and a queue.,Confused
+I don't see how recursion reaches the base case.,Confused
+This formula doesn't make sense to me yet.,Confused
+I'm lost when the explanation moves from one step to the next.,Confused
+Can you explain what this error message means?,Confused
+I don't understand why this loop stops here.,Confused
+The difference between HTTP and HTTPS is unclear.,Confused
+I can't follow how the values change in this program.,Confused
+I'm not sure how to identify a candidate key.,Confused
+I don't know which formula I should apply.,Confused
+The concept of overfitting is confusing to me.,Confused
+I can't understand how the layers in a neural network work together.,Confused
+I'm unsure why this function returns None.,Confused
+I don't understand the difference between a process and a thread.,Confused
+The proof skips steps that I cannot follow.,Confused
+I'm confused about when to use a list or a dictionary.,Confused
+I don't know how to start solving this graph problem.,Confused
+The meaning of time complexity is still unclear.,Confused
+I can't tell why this database table violates 2NF.,Confused
+I don't understand how an API request reaches the server.,Confused
+The inheritance example is difficult to follow.,Confused
+I'm not sure what this derivative represents.,Confused
+I can't figure out how the recursion tree is formed.,Confused
+The difference between supervised and unsupervised learning confuses me.,Confused
+I don't understand why this test case fails.,Confused
+I'm struggling to connect the definition with the example.,Confused
+Could you explain this concept in simpler steps?,Confused
+I don't see why this relation is not in 3NF.,Confused
+The difference between authentication and authorization is unclear.,Confused
+I cannot follow the logic behind this sorting algorithm.,Confused
+I'm unsure how to convert this ER diagram into tables.,Confused
+I don't understand what the loss function is measuring.,Confused
+The difference between an array and a linked list is confusing.,Confused
+I can't work out why this condition is always false.,Confused
+I'm not sure how to interpret this probability question.,Confused
+I've tried this Python problem many times and it still fails.,Frustrated
+This SQL error is really frustrating me.,Frustrated
+I'm annoyed that my code keeps producing the same bug.,Frustrated
+I've studied recursion again and again but I'm still stuck.,Frustrated
+I feel like giving up on this problem.,Frustrated
+I've rewritten the function several times and nothing works.,Frustrated
+This topic is making me frustrated.,Frustrated
+I keep getting the wrong answer even after checking my work.,Frustrated
+I'm fed up with these compiler errors.,Frustrated
+I've practised this formula repeatedly and still get it wrong.,Frustrated
+My program crashes every time I run this test.,Frustrated
+I'm getting irritated because the solution is not working.,Frustrated
+I have spent an hour debugging and made no progress.,Frustrated
+I keep failing the same type of DSA question.,Frustrated
+This database query is driving me crazy.,Frustrated
+I feel discouraged after getting another test case wrong.,Frustrated
+I've tried every approach I can think of.,Frustrated
+I'm frustrated because the explanation still isn't helping.,Frustrated
+I keep making the same mistake in algebra.,Frustrated
+This assignment feels impossible right now.,Frustrated
+I've changed the code several times but the bug remains.,Frustrated
+I'm tired of seeing the same error message.,Frustrated
+I cannot get this program to compile and it's annoying.,Frustrated
+I keep forgetting the steps even after revising.,Frustrated
+I'm struggling and losing patience with this chapter.,Frustrated
+Nothing I try seems to solve this graph question.,Frustrated
+I'm upset that my output differs from the expected output.,Frustrated
+I've practised SQL joins but still make mistakes.,Frustrated
+This problem is taking too long and I'm frustrated.,Frustrated
+I keep mixing up the formulas during practice.,Frustrated
+I feel stuck after multiple failed attempts.,Frustrated
+The test cases keep failing and I don't know why.,Frustrated
+I'm annoyed that a small change broke my program.,Frustrated
+I've watched the tutorial twice and still cannot solve it.,Frustrated
+I am frustrated with how difficult this concept feels.,Frustrated
+I keep getting runtime errors despite checking the code.,Frustrated
+I have tried to understand this proof several times without success.,Frustrated
+I'm losing patience with this debugging task.,Frustrated
+I feel discouraged because I cannot finish the exercise.,Frustrated
+I've repeated the same practice set and my mistakes continue.,Frustrated
+Why does a hash table usually provide fast lookup?,Curious
+I want to learn more about how neural networks learn.,Curious
+What would happen if a database had no primary key?,Curious
+I'm interested in how Python manages memory.,Curious
+Can you show me another example of dynamic programming?,Curious
+I'd like to explore how recommendation systems work.,Curious
+Why is binary search faster on a sorted array?,Curious
+I'm curious about real-world uses of graph algorithms.,Curious
+How can I extend this program with another feature?,Curious
+Tell me more about the trade-offs of microservices.,Curious
+What if the input size becomes one million?,Curious
+I want to understand the reasoning behind this algorithm.,Curious
+Could this SQL query be written in a different way?,Curious
+I'm interested in learning about transformer models.,Curious
+Why do operating systems use virtual memory?,Curious
+What are some practical applications of recursion?,Curious
+I'd like to explore advanced uses of inheritance.,Curious
+How does a browser communicate with a web server?,Curious
+What happens internally when a Python function is called?,Curious
+Can you explain an interesting application of probability?,Curious
+I want to compare different sorting algorithms.,Curious
+Why are indexes useful in a database?,Curious
+What other problems can be solved using a queue?,Curious
+I'm curious how a compiler turns code into machine instructions.,Curious
+Can you give me a more challenging example?,Curious
+I'd like to learn how model evaluation works.,Curious
+What are the limitations of this approach?,Curious
+How could this algorithm be optimized further?,Curious
+I'm interested in how encryption protects data.,Curious
+What if we changed this assumption in the proof?,Curious
+Can you connect this concept to a real application?,Curious
+I want to explore the difference between REST and GraphQL.,Curious
+Why does gradient descent update weights this way?,Curious
+What are some edge cases for this function?,Curious
+Could we investigate a more efficient solution?,Curious
+How does a database optimizer choose a query plan?,Curious
+I want to know how distributed systems handle failures.,Curious
+What other techniques are used for feature selection?,Curious
+Can you explain the history behind this mathematical idea?,Curious
+I'd like to try an extension of this coding exercise.,Curious
+I understand binary search and I'm ready for a harder problem.,Confident
+I can solve basic SQL joins without help now.,Confident
+The concept makes sense and I want to try an advanced example.,Confident
+I'm comfortable with loops and functions in Python.,Confident
+I understand the proof and can explain it in my own words.,Confident
+I solved this DSA problem independently.,Confident
+I'm confident about identifying primary and foreign keys.,Confident
+I can explain the difference between a stack and a queue.,Confident
+I've mastered the basics and want to practise edge cases.,Confident
+I understand recursion and can trace the calls.,Confident
+I can write this query without looking at the notes.,Confident
+The algorithm is clear to me now.,Confident
+I'm ready to apply this concept to a larger problem.,Confident
+I understand normalization and can identify 3NF.,Confident
+I can debug this type of error on my own.,Confident
+I feel comfortable using dictionaries in Python.,Confident
+I can derive the formula and explain each step.,Confident
+I've practised enough to attempt a timed question.,Confident
+I understand the model evaluation metrics.,Confident
+I can implement a linked list from scratch.,Confident
+This topic feels easy after the examples.,Confident
+I can compare the time complexity of these algorithms.,Confident
+I'm ready to solve a more challenging graph problem.,Confident
+I understand how the API endpoint works.,Confident
+I can explain inheritance and polymorphism clearly.,Confident
+I solved the practice questions correctly.,Confident
+I know how to convert this ER diagram into tables.,Confident
+I can explain overfitting and how to reduce it.,Confident
+I feel prepared to attempt the next chapter.,Confident
+I can write unit tests for this function.,Confident
+I understand the steps and can teach them to someone else.,Confident
+I'm confident applying this formula to new values.,Confident
+I can identify the edge cases before coding.,Confident
+I can solve this probability question independently.,Confident
+I understand the difference between processes and threads.,Confident
+I'm ready to optimize my working solution.,Confident
+I can explain why this query uses an index.,Confident
+I have a solid grasp of the fundamentals now.,Confident
+I can solve this example without hints.,Confident
+I'm comfortable moving on to a more advanced topic.,Confident
+These repetitive exercises are boring me.,Bored
+I'm losing interest in this chapter.,Bored
+This lesson feels dull and repetitive.,Bored
+I want a more engaging way to learn SQL.,Bored
+I'm bored of reading definitions without examples.,Bored
+The same type of question over and over is not interesting.,Bored
+I'm finding this lecture hard to stay engaged with.,Bored
+Can we do something more interactive than notes?,Bored
+This topic feels repetitive now.,Bored
+I'm tired of memorizing facts without using them.,Bored
+I wish this Python lesson had a practical challenge.,Bored
+I'm not interested in another identical practice question.,Bored
+The explanation is too repetitive to hold my attention.,Bored
+I want to learn this through a small project instead.,Bored
+I'm zoning out while reading this material.,Bored
+These examples all feel the same.,Bored
+I'd prefer a game-like activity for learning algorithms.,Bored
+I'm finding it hard to stay focused on this routine exercise.,Bored
+This lesson doesn't feel engaging.,Bored
+I need a different activity to make this topic interesting.,Bored
+I'm tired of just watching tutorials.,Bored
+The worksheet is repetitive and I'm losing focus.,Bored
+Can I learn this concept by building something?,Bored
+I'm not enjoying these long theory explanations.,Bored
+This practice session feels monotonous.,Bored
+I'd rather try a real-world example than another definition.,Bored
+I'm bored with solving the same simple problems.,Bored
+The lesson needs a more interesting challenge.,Bored
+I keep losing attention during this topic.,Bored
+I'd like to switch from reading to hands-on practice.,Bored
+This material feels dry without a demonstration.,Bored
+I'm not engaged by these memorization tasks.,Bored
+Can we make this exercise more practical?,Bored
+I'm losing motivation because the activities are repetitive.,Bored
+I'd prefer a short coding challenge to another lecture.,Bored
+The examples are too similar and I'm bored.,Bored
+I'm struggling to pay attention to this lesson.,Bored
+I'd like a project-based way to study DBMS.,Bored
+This topic feels uninteresting when it's only theory.,Bored
+I need a more varied way to practise this skill.,Bored
+I cannot tell which step should happen first in this solution.,Confused
+I'm unsure why the answer changes when I substitute this value.,Confused
+Could you explain the relationship between these two DBMS concepts?,Confused
+I don't understand how to trace this recursive function.,Confused
+The network diagram and the written explanation don't match for me.,Confused
+I can't work out why this SQL join duplicates the rows.,Confused
+I keep making the same syntax mistake and it's getting frustrating.,Frustrated
+I've followed the steps but my program still doesn't work.,Frustrated
+I'm frustrated that I cannot finish this exercise today.,Frustrated
+Every time I fix one bug another one appears.,Frustrated
+I'm losing patience with these repeated wrong answers.,Frustrated
+I've tried the example several times and still cannot reproduce it.,Frustrated
+What changes if we use a different data structure here?,Curious
+I'd like to see how this idea is used in an actual application.,Curious
+Can we compare this method with another approach?,Curious
+How would this solution behave with unusual inputs?,Curious
+I'm curious about the reason behind this design choice.,Curious
+What experiment could help me understand this model better?,Curious
+I can explain this concept and give my own example.,Confident
+I solved the exercise and checked the edge cases.,Confident
+I'm ready to apply this method to a new problem.,Confident
+I can identify the error and fix it independently.,Confident
+I understand the topic well enough to attempt a quiz.,Confident
+I can compare these two approaches and explain the difference.,Confident
+I'm losing interest because this lesson has no hands-on work.,Bored
+I'd rather build a small app than read another long explanation.,Bored
+The exercises feel too similar to keep me interested.,Bored
+I'm finding it difficult to stay engaged with this lecture.,Bored
+Can we use a practical challenge instead of more theory?,Bored
+This revision activity feels repetitive and unmotivating.,Bored

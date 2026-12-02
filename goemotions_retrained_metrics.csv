@@ -1,0 +1,2 @@
+model,dataset,train_examples,test_examples,accuracy,macro_precision,macro_recall,macro_f1
+DistilBERT fine-tuned on GoEmotions,GoEmotions clear single-label subset,1600,400,0.7125,0.7298850574712643,0.7124999999999999,0.7069597069597069

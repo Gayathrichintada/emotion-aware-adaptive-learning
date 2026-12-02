@@ -1,0 +1,18 @@
+{
+  "labels": [
+    "Bored",
+    "Confident",
+    "Confused",
+    "Curious",
+    "Frustrated"
+  ],
+  "label_to_id": {
+    "Bored": 0,
+    "Confident": 1,
+    "Confused": 2,
+    "Curious": 3,
+    "Frustrated": 4
+  },
+  "max_length": 40,
+  "vocab_size": 488
+}

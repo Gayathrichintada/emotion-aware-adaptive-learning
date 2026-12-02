@@ -1,0 +1,3 @@
+model,dataset,examples,accuracy,macro_precision,macro_recall,macro_f1
+BiLSTM,GoEmotions clear confusion/curiosity subset,2000,0.3735,0.5971251175094554,0.3735,0.3913488484504384
+DistilBERT,GoEmotions clear confusion/curiosity subset,2000,0.335,0.7437579025389859,0.335,0.4101553305005031
